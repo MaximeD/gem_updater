@@ -10,7 +10,7 @@ Updates:
 
 Development tools:
 
-* bump to ruby 4.0.9
+* bump to ruby 4.1.0
 
 # v9.0.0 (April 01, 2026)
 
