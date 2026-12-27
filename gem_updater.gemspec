@@ -33,7 +33,7 @@ Gem::Specification.new do |s|
   s.add_development_dependency 'rubocop', '~> 1.92'
   s.add_development_dependency 'rubocop-performance', '~> 1.27'
   s.add_development_dependency 'vcr', '~> 6.4'
-  s.add_development_dependency 'webmock', '~> 3.34'
+  s.add_development_dependency 'webmock', '~> 6.0'
 
   s.executables << 'gem_update'
 end
